@@ -5,13 +5,15 @@
 For Zelinsky's Conjecture 27 (Integers 23 (2023), A13, p. 13), we extend his 2018 divergence result (Proposition 54) at α = 2 to an asymptotic for every fixed α > 1: the first difference of the Norton threshold is asymptotic to pₙ^(α−1), where pₙ is the nth prime. For α ≥ 2 the positive values of the first difference have density zero. At α = 2 a second difference vanishes, and another is negative after a non-record prime gap.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25400788](https://doi.org/10.5281/zenodo.25400788)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25400787](https://doi.org/10.5281/zenodo.25400787)
 - License: CC-BY-4.0
 - Version: 4
 - Mathesis record: [zelinsky-norton-conjecture-27](https://mathesis-omega-research.apps.chrono-ai.fun/papers/zelinsky-norton-conjecture-27?version=4)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). The first-difference asymptotic for Zelinsky's Norton thresholds. Mathesis, version 4. https://mathesis-omega-research.apps.chrono-ai.fun/papers/zelinsky-norton-conjecture-27?version=4
+Haobo Ma, Wenlin Zhang (2026). The first-difference asymptotic for Zelinsky's Norton thresholds. Mathesis, version 4. https://doi.org/10.5281/zenodo.25400788
 
 ## Statement progress
 
