@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this work, cite it."
+title: "The first-difference asymptotic for Zelinsky's Norton thresholds"
+authors:
+  - name: "Haobo Ma"
+  - name: "Wenlin Zhang"
+date-released: "2026-12-18"
+version: "4"
+url: "https://mathesis-omega-research.apps.chrono-ai.fun/papers/zelinsky-norton-conjecture-27?version=4"
+license: "CC-BY-4.0"

@@ -1,0 +1,12 @@
+alpha=3/2; thresholds n=1..41; first differences n=1..40; largest crossing prime=2539
+first differences: 1, 1, 2, 3, 3, 3, 4, 5, 6, 5, 6, 6, 6, 7, 7, 8, 7, 8, 8, 9, 9, 9, 10, 9, 10, 10, 11, 10, 12, 12, 11, 12, 11, 12, 13, 12, 13, 13, 13, 13
+alpha=2/1; thresholds n=1..41; first differences n=1..40; largest crossing prime=35081
+first differences: 1, 4, 8, 12, 14, 21, 23, 30, 35, 36, 43, 45, 49, 57, 63, 66, 68, 76, 80, 85, 94, 98, 104, 108, 109, 117, 124, 132, 141, 149, 144, 151, 156, 164, 165, 174, 179, 184, 191, 197
+alpha=3/1; thresholds n=1..13; first differences n=1..12; largest crossing prime=82571
+first differences: 5, 25, 64, 143, 217, 371, 518, 790, 1053, 1248, 1675, 1949
+alpha=2; starting primes n=1..10: 2, 3, 5, 7, 11, 13, 17, 19, 23, 29
+alpha=2; threshold lengths n=1..10: 2, 3, 7, 15, 27, 41, 62, 85, 115, 150
+alpha=2; terminal primes n=1..10: 3, 7, 23, 61, 127, 199, 337, 479, 677, 937
+alpha=2; n=43; consecutive thresholds=(3900, 4112, 4324); f_2(n)=0
+alpha=2; n=47; consecutive thresholds=(4775, 5016, 5255); f_2(n)=-2
+p_47-p_46=12; p_31-p_30=14
